@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f1f5f7;
+  color: #132e3d;
+  font: 16px/1.5 system-ui;
+}
+main {
+  width: min(94%, 780px);
+  margin: 4vh auto;
+}
+header,
+section {
+  padding: clamp(16px, 3vw, 30px);
+  border-radius: 20px;
+  margin-bottom: 16px;
+  background: white;
+}
+header {
+  background: #10392e;
+  color: white;
+}
+small {
+  color: #adf6d7;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+}
+h1 {
+  letter-spacing: -0.045em;
+  font-size: clamp(30px, 5vw, 44px);
+  line-height: 1.1;
+  margin: 12px 0;
+}
+p {
+  margin: 8px 0;
+}
+input,
+select,
+button {
+  max-width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #bdd1d9;
+  border-radius: 10px;
+  font: inherit;
+  color: inherit;
+  background: white;
+}
+button {
+  background: #16664e;
+  color: white;
+  cursor: pointer;
+  border: 0;
+  font-weight: 600;
+}
+button:hover {
+  background: #164758;
+}
+button.alt {
+  background: #e6f1f1;
+  color: #124850;
+}
+.row,
+form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+label input {
+  display: block;
+  width: 100%;
+}
+.g {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 44px;
+  gap: 7px;
+  margin: 9px 0;
+  align-items: end;
+}
+output {
+  display: block;
+  font-weight: 650;
+  font-size: 21px;
+  color: #16664e;
+  margin: 15px 0;
+  white-space: pre-line;
+}
+article {
+  padding: 11px 0;
+  border-bottom: 1px solid #dce6eb;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+article b {
+  color: #16664e;
+}
+#log {
+  max-height: 320px;
+  overflow: auto;
+}
+@media (max-width: 520px) {
+  .g {
+    grid-template-columns: 1.5fr 1fr 1fr 36px;
+  }
+  input,
+  select,
+  button {
+    padding: 9px 5px;
+  }
+  label {
+    font-size: 12px;
+  }
+}
+@media print {
+  button,
+  form,
+  small {
+    display: none;
+  }
+  main {
+    margin: 0;
+    width: 100%;
+  }
+  header {
+    color: black;
+  }
+  section,
+  header {
+    padding: 0;
+  }
+}
+
+:root {
+  --brand: #16664e;
+  --ink: #10392e;
+}
+body {
+  background: linear-gradient(140deg, #f6f9fc, #e9eef3);
+  min-height: 100vh;
+  margin: 0;
+  padding: 1px 0 24px;
+}
+header {
+  background: linear-gradient(122deg, var(--ink), var(--brand));
+  box-shadow: 0 8px 18px #10203011;
+}
+section {
+  border: 1px solid #dce6ee;
+  box-shadow: 0 12px 40px #10203008;
+}
+section,
+header {
+  border-radius: 18px;
+}
+input,
+button,
+select {
+  font: inherit;
+  min-height: 44px;
+}
+label input,
+label select {
+  font-size: 16px;
+  font-weight: 400;
+}
+label {
+  min-width: 0;
+  max-width: 100%;
+}
+small {
+  font-size: 12px;
+}
+button {
+  font-weight: 600;
+  transition: background 0.16s;
+}
+button.alt {
+  background: #edf2f7;
+  color: var(--ink);
+}
+button:hover,
+button.alt:hover {
+  color: white;
+  background: var(--ink);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #ea9631;
+  outline-offset: 3px;
+}
+summary {
+  font-weight: 650;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 8px 0;
+}
+output:not(:empty) {
+  background: #f3f7fa;
+  border-left: 4px solid var(--brand);
+  padding: 14px 16px;
+  border-radius: 8px;
+}
+article {
+  padding: 14px 0;
+}
+input[type="file"] {
+  background: #f9fafc;
+  padding: 8px;
+  font-size: 14px;
+}
+input::file-selector-button {
+  padding: 7px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--ink);
+  color: white;
+}
+footer {
+  font-size: 13px;
+  color: #506575;
+  text-align: center;
+}
+#status:empty {
+  display: none;
+}
+#status:not(:empty) {
+  padding: 10px;
+  color: #82250f;
+}
+@media (max-width: 550px) {
+  main {
+    margin: 12px auto;
+  }
+  .row,
+  form {
+    gap: 8px;
+  }
+  button {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+  input,
+  select {
+    font-size: 16px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  .g button {
+    padding: 4px;
+  }
+  .g label {
+    font-size: 12px;
+  }
+}
+@media print {
+  header {
+    background: white;
+    box-shadow: none;
+  }
+  section {
+    box-shadow: none;
+    border: none;
+  }
+  input[type="file"],
+  footer,
+  .no-print {
+    display: none;
+  }
+  article {
+    break-inside: avoid;
+  }
+}

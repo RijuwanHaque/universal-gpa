@@ -1,0 +1,11 @@
+.env*
+.dev.vars*
+node_modules/
+.DS_Store
+*.log
+*.sqlite*
+*.mp4
+*.webm
+*.mov
+week.json
+playlist.json

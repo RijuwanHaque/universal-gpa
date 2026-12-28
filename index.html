@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GPA & SGPA calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <small>UNIVERSAL / GPA</small>
+        <h1>GPA & SGPA calculator</h1>
+        <p>Enter credits and grade points. Subject names are optional.</p>
+      </header>
+      <section>
+        <div class="row">
+          Scale
+          <select id="scale" aria-label="Maximum points">
+            <option>10</option>
+            <option>4</option>
+            <option>5</option>
+          </select>
+          <button id="demo" class="alt">Load example</button>
+        </div>
+        <details>
+          <summary>Use letter grades</summary>
+          <label>
+            Enter your own grade scale
+            <input id="mapping" placeholder="A+=10,A=8.5,B=6,F=0" />
+          </label>
+          <p>
+            Enter a letter or number under Grade. The example is illustrative.
+          </p>
+        </details>
+        <div id="rows"></div>
+        <button id="add">+ Subject</button>
+        <details>
+          <summary style="margin-top: 20px">Include previous semesters</summary>
+          <div class="row">
+            <label>
+              Prior credits
+              <input type="number" id="prior" />
+            </label>
+            <label>
+              Prior CGPA
+              <input type="number" id="average" />
+            </label>
+          </div>
+        </details>
+        <details id="history">
+          <summary>Combine multiple previous semesters</summary>
+          <p>
+            Enter credits and SGPA for each completed semester. Apply the
+            combined result to the current calculation.
+          </p>
+          <div id="terms"></div>
+          <div class="row">
+            <button id="term" class="alt">+ Semester</button>
+            <button id="use">Apply prior grades</button>
+          </div>
+          <p id="historyStatus" role="status"></p>
+        </details>
+        <output id="result"></output>
+        <p id="formula"></p>
+        <details id="plan">
+          <summary>Plan my next semester</summary>
+          <div class="row">
+            <label>
+              Target CGPA
+              <input id="target" type="number" min="0" step="any" />
+            </label>
+            <label>
+              Next credits
+              <input id="next" type="number" min="0" step="any" />
+            </label>
+          </div>
+          <p id="needed" role="status"></p>
+        </details>
+        <div class="row">
+          <button onclick="print()">Print / PDF</button>
+          <button class="alt" id="reset">Reset</button>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+      <footer>Works offline · No account needed</footer>
+    </main>
+    <script src="core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
